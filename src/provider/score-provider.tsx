@@ -19,7 +19,7 @@ export const useScore = () => {
   return context;
 }
 
-export const ScoreProvider = ({ children }) => {
+export const ScoreProvider = ({ children }: { children: React.ReactNode }) => {
   const [scores, setScores] = useState(readScores);
 
   const leadingScores = [...scores].sort(
